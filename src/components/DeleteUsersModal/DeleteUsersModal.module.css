@@ -1,0 +1,86 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(15, 24, 22, 0.42);
+}
+
+.card {
+  width: 100%;
+  max-width: 520px;
+  padding: 20px;
+  border-radius: 18px;
+  background-color: var(--color-surface);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.title {
+  margin: 0;
+  font-size: 22px;
+  line-height: 1.2;
+}
+
+.closeButton {
+  border: none;
+  background-color: transparent;
+  color: var(--text-soft);
+  font-size: 28px;
+  cursor: pointer;
+  transform: rotate(45deg);
+}
+
+.text {
+  margin-bottom: 16px;
+  line-height: 1.5;
+}
+
+.errorText {
+  color: var(--color-danger);
+  font-size: 14px;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.button {
+  height: 40px;
+  padding: 0 16px;
+  border-radius: 10px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.buttonCancel {
+  background-color: transparent;
+  border: none;
+  color: var(--color-text);
+}
+
+.buttonCancel:hover {
+  color: var(--color-text-soft);
+}
+
+.buttonDanger {
+  border: none;
+  background: var(--color-danger);
+  color: #fff;
+  font-weight: 600;
+}
+
+.buttonDanger:hover {
+  background: color-mix(in srgb, var(--color-danger), transparent 30%);
+}

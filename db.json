@@ -1,0 +1,512 @@
+{
+  "groups": [
+    { "id": "g-management", "name": "Руководство" },
+    { "id": "g-accounting", "name": "Бухгалтерия" },
+    { "id": "g-hr", "name": "HR" },
+    { "id": "g-dev", "name": "Разработка" },
+    { "id": "g-marketing", "name": "Маркетинг" }
+  ],
+  "users": [
+    {
+      "id": "u-001",
+      "fullName": "Александр Пушкин",
+      "email": "a.pushkin@company.ru",
+      "login": "apushkin",
+      "phone": "+7 (900) 111-22-33",
+      "group": "Руководство",
+      "post": "Генеральный директор",
+      "salary": 350000
+    },
+    {
+      "id": "u-002",
+      "fullName": "Николай Николаев",
+      "email": "n.nikolaev@company.ru",
+      "login": "nnikolaev",
+      "phone": "+7 (933) 444-99-88",
+      "group": "Руководство",
+      "post": "Операционный директор",
+      "salary": 200000
+    },
+    {
+      "id": "u-003",
+      "fullName": "Елена Прекрасная",
+      "email": "e.prekrasnaya@company.ru",
+      "login": "eprekrasnaya",
+      "phone": "+7 (900) 555-00-11",
+      "group": "Руководство",
+      "post": "Коммерческий директор",
+      "salary": 280000
+    },
+    {
+      "id": "u-004",
+      "fullName": "Игорь Северянин",
+      "email": "i.severyanin@company.ru",
+      "login": "iseveryanin",
+      "phone": "+7 (900) 222-33-44",
+      "group": "Руководство",
+      "post": "Технический директор",
+      "salary": 300000
+    },
+    {
+      "id": "u-005",
+      "fullName": "Анна Ахматова",
+      "email": "a.akhmatova@company.ru",
+      "login": "aakhmatova",
+      "phone": "+7 (900) 333-44-55",
+      "group": "Бухгалтерия",
+      "post": "Главный бухгалтер",
+      "salary": 150000
+    },
+    {
+      "id": "u-006",
+      "fullName": "Светлана Степанова",
+      "email": "s.stepanova@company.ru",
+      "login": "sstepanova",
+      "phone": "+7 (933) 333-99-88",
+      "group": "Бухгалтерия",
+      "post": "Экономист",
+      "salary": 85000
+    },
+    {
+      "id": "u-007",
+      "fullName": "Марина Комарова",
+      "email": "m.komarova@company.ru",
+      "login": "mkomarova",
+      "phone": "+7 (966) 333-77-88",
+      "group": "Бухгалтерия",
+      "post": "Кассир",
+      "salary": 55000
+    },
+    {
+      "id": "u-008",
+      "fullName": "Людмила Никитина",
+      "email": "l.nikitina@company.ru",
+      "login": "lnikitina",
+      "phone": "+7 (955) 234-22-33",
+      "group": "Бухгалтерия",
+      "post": "Помощник бухгалтера",
+      "salary": 50000
+    },
+    {
+      "id": "u-009",
+      "fullName": "Дмитрий Менделеев",
+      "email": "d.mendeleev@company.ru",
+      "login": "dmendeleev",
+      "phone": "+7 (900) 444-55-66",
+      "group": "Бухгалтерия",
+      "post": "Аудитор",
+      "salary": 120000
+    },
+    {
+      "id": "u-010",
+      "fullName": "Татьяна Михайлова",
+      "email": "t.mikhailova@company.ru",
+      "login": "tmikhailova",
+      "phone": "+7 (911) 555-66-77",
+      "group": "HR",
+      "post": "Рекрутер",
+      "salary": 70000
+    },
+    {
+      "id": "u-011",
+      "fullName": "Виктория Волкова",
+      "email": "v.volkova@company.ru",
+      "login": "vvolkova",
+      "phone": "+7 (922) 444-00-44",
+      "group": "HR",
+      "post": "Специалист по КДП",
+      "salary": 65000
+    },
+    {
+      "id": "u-012",
+      "fullName": "Дарья Орлова",
+      "email": "d.orlova@company.ru",
+      "login": "dorlova",
+      "phone": "+7 (933) 555-99-88",
+      "group": "HR",
+      "post": "Менеджер по обучению",
+      "salary": 80000
+    },
+    {
+      "id": "u-013",
+      "fullName": "Олеся Беляева",
+      "email": "o.belyaeva@company.ru",
+      "login": "obelyaeva",
+      "phone": "+7 (955) 456-44-55",
+      "group": "HR",
+      "post": "HR Brand Manager",
+      "salary": 95000
+    },
+    {
+      "id": "u-014",
+      "fullName": "Вероника Титова",
+      "email": "v.titova@company.ru",
+      "login": "vtitova",
+      "phone": "+7 (966) 555-77-88",
+      "group": "HR",
+      "post": "Career Coach",
+      "salary": 85000
+    },
+    {
+      "id": "u-015",
+      "fullName": "Сергей Есенин",
+      "email": "s.esenin@company.ru",
+      "login": "sesenin",
+      "phone": "+7 (900) 666-77-88",
+      "group": "Разработка",
+      "post": "Lead Developer",
+      "salary": 250000
+    },
+    {
+      "id": "u-016",
+      "fullName": "Андрей Морозов",
+      "email": "a.morozov@company.ru",
+      "login": "amorozov",
+      "phone": "+7 (922) 333-00-33",
+      "group": "Разработка",
+      "post": "DevOps Engineer",
+      "salary": 190000
+    },
+    {
+      "id": "u-017",
+      "fullName": "Максим Лебедев",
+      "email": "m.lebedev@company.ru",
+      "login": "mlebedev",
+      "phone": "+7 (922) 555-00-55",
+      "group": "Разработка",
+      "post": "Mobile Developer",
+      "salary": 165000
+    },
+    {
+      "id": "u-018",
+      "fullName": "Артем Козлов",
+      "email": "a.kozlov@company.ru",
+      "login": "akozlov",
+      "phone": "+7 (933) 222-99-88",
+      "group": "Разработка",
+      "post": "System Analyst",
+      "salary": 130000
+    },
+    {
+      "id": "u-019",
+      "fullName": "Павел Макаров",
+      "email": "p.makarov@company.ru",
+      "login": "pmakarov",
+      "phone": "+7 (955) 123-11-22",
+      "group": "Разработка",
+      "post": "Junior Developer",
+      "salary": 75000
+    },
+    {
+      "id": "u-020",
+      "fullName": "Роман Захаров",
+      "email": "r.zakharov@company.ru",
+      "login": "rzakharov",
+      "phone": "+7 (955) 345-33-44",
+      "group": "Разработка",
+      "post": "Data Scientist",
+      "salary": 185000
+    },
+    {
+      "id": "u-021",
+      "fullName": "Константин Тарасов",
+      "email": "k.tarasov@company.ru",
+      "login": "ktarasov",
+      "phone": "+7 (955) 567-55-66",
+      "group": "Разработка",
+      "post": "UI/UX Designer",
+      "salary": 110000
+    },
+    {
+      "id": "u-022",
+      "fullName": "Григорий Жуков",
+      "email": "g.zhukov@company.ru",
+      "login": "gzhukov",
+      "phone": "+7 (966) 222-77-88",
+      "group": "Разработка",
+      "post": "Cybersecurity Specialist",
+      "salary": 175000
+    },
+    {
+      "id": "u-023",
+      "fullName": "Владислав Киселев",
+      "email": "v.kiselev@company.ru",
+      "login": "vkiselev",
+      "phone": "+7 (966) 444-77-88",
+      "group": "Разработка",
+      "post": "Project Manager",
+      "salary": 140000
+    },
+    {
+      "id": "u-024",
+      "fullName": "Иван Тургенев",
+      "email": "i.turgenev@company.ru",
+      "login": "iturgenev",
+      "phone": "+7 (900) 777-88-99",
+      "group": "Разработка",
+      "post": "Backend Developer",
+      "salary": 160000
+    },
+    {
+      "id": "u-025",
+      "fullName": "Михаил Лермонтов",
+      "email": "m.lermontov@company.ru",
+      "login": "mlermontov",
+      "phone": "+7 (900) 888-99-00",
+      "group": "Маркетинг",
+      "post": "Marketing Director",
+      "salary": 180000
+    },
+    {
+      "id": "u-026",
+      "fullName": "Ольга Ларина",
+      "email": "o.larina@company.ru",
+      "login": "olarina",
+      "phone": "+7 (900) 999-00-11",
+      "group": "Маркетинг",
+      "post": "SMM Specialist",
+      "salary": 75000
+    },
+    {
+      "id": "u-027",
+      "fullName": "Владимир Маяковский",
+      "email": "v.mayakovsky@company.ru",
+      "login": "vmayakovsky",
+      "phone": "+7 (900) 123-45-67",
+      "group": "Маркетинг",
+      "post": "Copywriter",
+      "salary": 70000
+    },
+    {
+      "id": "u-028",
+      "fullName": "Афанасий Фет",
+      "email": "a.fet@company.ru",
+      "login": "afet",
+      "phone": "+7 (900) 234-56-78",
+      "group": "Маркетинг",
+      "post": "SEO Specialist",
+      "salary": 90000
+    },
+    {
+      "id": "u-029",
+      "fullName": "Антон Чехов",
+      "email": "a.chekhov@company.ru",
+      "login": "achekhov",
+      "phone": "+7 (900) 345-67-89",
+      "group": "Маркетинг",
+      "post": "Email Marketer",
+      "salary": 85000
+    },
+    {
+      "id": "u-030",
+      "fullName": "Юлия Егорова",
+      "email": "y.egorova@company.ru",
+      "login": "yegorova",
+      "phone": "+7 (933) 111-99-88",
+      "group": "",
+      "post": "Помощник руководителя",
+      "salary": 60000
+    },
+    {
+      "id": "u-031",
+      "fullName": "Евгения Белова",
+      "email": "e.belova@company.ru",
+      "login": "ebelova",
+      "phone": "+7 (966) 111-77-88",
+      "group": "",
+      "post": "Клининг-менеджер",
+      "salary": 45000
+    },
+    {
+      "id": "u-032",
+      "fullName": "Павел Цветков",
+      "email": "p.cvetkov@company.ru",
+      "login": "pcvetkov",
+      "phone": "+7 (908) 029-72-45",
+      "group": "",
+      "post": "Офис-менеджер",
+      "salary": 55000
+    },
+    {
+      "id": "u-033",
+      "fullName": "Илья Обломов",
+      "email": "i.oblomov@company.ru",
+      "login": "ioblomov",
+      "phone": "+7 (900) 456-78-90",
+      "group": "Разработка",
+      "post": "QA Engineer",
+      "salary": 115000
+    },
+    {
+      "id": "u-034",
+      "fullName": "Федор Достоевский",
+      "email": "f.dostoevsky@company.ru",
+      "login": "fdostoevsky",
+      "phone": "+7 (900) 567-89-01",
+      "group": "Разработка",
+      "post": "Frontend Developer",
+      "salary": 145000
+    },
+    {
+      "id": "u-035",
+      "fullName": "Лев Толстой",
+      "email": "l.tolstoy@company.ru",
+      "login": "ltolstoy",
+      "phone": "+7 (900) 678-90-12",
+      "group": "Руководство",
+      "post": "Советник",
+      "salary": 220000
+    },
+    {
+      "id": "u-036",
+      "fullName": "Борис Пастернак",
+      "email": "b.pasternak@company.ru",
+      "login": "bpasternak",
+      "phone": "+7 (900) 789-01-23",
+      "group": "HR",
+      "post": "HR Director",
+      "salary": 170000
+    },
+    {
+      "id": "u-037",
+      "fullName": "Иосиф Бродский",
+      "email": "i.brodsky@company.ru",
+      "login": "ibrodsky",
+      "phone": "+7 (900) 890-12-34",
+      "group": "Маркетинг",
+      "post": "PR Manager",
+      "salary": 105000
+    },
+    {
+      "id": "u-038",
+      "fullName": "Марина Цветаева",
+      "email": "m.tsvetaeva@company.ru",
+      "login": "mtsvetaeva",
+      "phone": "+7 (900) 901-23-45",
+      "group": "Бухгалтерия",
+      "post": "Старший бухгалтер",
+      "salary": 95000
+    },
+    {
+      "id": "u-039",
+      "fullName": "Владимир Набоков",
+      "email": "v.nabokov@company.ru",
+      "login": "vnabokov",
+      "phone": "+7 (900) 012-34-56",
+      "group": "Разработка",
+      "post": "Technical Writer",
+      "salary": 100000
+    },
+    {
+      "id": "u-040",
+      "fullName": "Михаил Булгаков",
+      "email": "m.bulgakov@company.ru",
+      "login": "mbulgakov",
+      "phone": "+7 (900) 123-12-12",
+      "group": "Разработка",
+      "post": "System Administrator",
+      "salary": 125000
+    },
+    {
+      "id": "u-041",
+      "fullName": "Сергей Довлатов",
+      "email": "s.dovlatov@company.ru",
+      "login": "sdovlatov",
+      "phone": "+7 (900) 234-23-23",
+      "group": "Маркетинг",
+      "post": "Content Manager",
+      "salary": 78000
+    },
+    {
+      "id": "u-042",
+      "fullName": "Александр Блок",
+      "email": "a.blok@company.ru",
+      "login": "ablok",
+      "phone": "+7 (900) 345-34-34",
+      "group": "",
+      "post": "Курьер",
+      "salary": 40000
+    },
+    {
+      "id": "u-043",
+      "fullName": "Иван Бунин",
+      "email": "i.bunin@company.ru",
+      "login": "ibunin",
+      "phone": "+7 (900) 456-45-45",
+      "group": "Бухгалтерия",
+      "post": "Налоговый консультант",
+      "salary": 110000
+    },
+    {
+      "id": "u-044",
+      "fullName": "Василий Теркин",
+      "email": "v.terkin@company.ru",
+      "login": "vterkin",
+      "phone": "+7 (900) 567-56-56",
+      "group": "",
+      "post": "Водитель",
+      "salary": 65000
+    },
+    {
+      "id": "u-045",
+      "fullName": "Зинаида Гиппиус",
+      "email": "z.gippius@company.ru",
+      "login": "zgippius",
+      "phone": "+7 (900) 678-67-67",
+      "group": "HR",
+      "post": "Compensation & Benefits",
+      "salary": 115000
+    },
+    {
+      "id": "u-046",
+      "fullName": "Даниил Хармс",
+      "email": "d.kharms@company.ru",
+      "login": "dkharms",
+      "phone": "+7 (900) 789-78-78",
+      "group": "Разработка",
+      "post": "Game Developer",
+      "salary": 155000
+    },
+    {
+      "id": "u-047",
+      "fullName": "Александр Грин",
+      "email": "a.grin@company.ru",
+      "login": "agrin",
+      "phone": "+7 (900) 890-89-89",
+      "group": "Маркетинг",
+      "post": "Media Planner",
+      "salary": 92000
+    },
+    {
+      "id": "u-048",
+      "fullName": "Виктор Пелевин",
+      "email": "v.pelevin@company.ru",
+      "login": "vpelevin",
+      "phone": "+7 (900) 901-90-90",
+      "group": "Разработка",
+      "post": "Solution Architect",
+      "salary": 230000
+    },
+    {
+      "id": "u-049",
+      "fullName": "Кирилл и Мефодий",
+      "email": "km@company.ru",
+      "login": "kmefodiy",
+      "phone": "+7 (900) 000-11-22",
+      "group": "",
+      "post": "Архивариус",
+      "salary": 50000
+    },
+    {
+      "id": "u-050",
+      "fullName": "Велемир Хлебников",
+      "email": "v.khlebnikov@company.ru",
+      "login": "vkhlebnikov",
+      "phone": "+7 (900) 111-00-00",
+      "group": "Разработка",
+      "post": "Research Engineer",
+      "salary": 170000
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

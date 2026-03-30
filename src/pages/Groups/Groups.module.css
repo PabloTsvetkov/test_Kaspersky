@@ -1,0 +1,160 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.header h1 {
+  margin: 0;
+}
+
+.header p {
+  margin-top: 8px;
+  color: var(--color-text-soft);
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+}
+
+.statCard {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: var(--shadow-sm);
+}
+
+.statCard > span:first-of-type {
+  color: var(--color-text-soft);
+  font-size: 14px;
+}
+
+.statHint {
+  color: var(--color-text-soft);
+  font-size: 12px;
+  line-height: 1.35;
+  margin-top: -4px;
+}
+
+.statCard strong {
+  font-size: 28px;
+  line-height: 1;
+}
+
+.controls {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.search,
+.select {
+  height: 42px;
+  border-radius: 10px;
+  border: 1px solid var(--color-primary);
+  background: var(--color-surface);
+  color: var(--color-text);
+  outline: none;
+  padding: 0 12px;
+}
+
+.search {
+  min-width: 280px;
+  flex: 1;
+}
+
+.select {
+  min-width: 220px;
+}
+
+.search:focus-visible,
+.select:focus-visible {
+  border: 2px solid var(--color-primary-active);
+}
+
+.tableWrap {
+  overflow: auto;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+}
+
+.table {
+  width: 100%;
+  min-width: 900px;
+  border-collapse: collapse;
+}
+
+.table th,
+.table td {
+  padding: 14px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.table th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--color-surface-muted);
+  white-space: nowrap;
+}
+
+.posts {
+  color: var(--color-text-soft);
+}
+
+.empty,
+.message {
+  color: var(--color-text-soft);
+}
+
+.empty {
+  text-align: center !important;
+  padding: 34px 12px !important;
+}
+
+.alertBlock {
+  border: 1px solid var(--color-warning);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  background: #fff9ef;
+}
+
+.alertBlock h2 {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+.alertBlock p {
+  margin: 6px 0;
+}
+
+@media (max-width: 1024px) {
+  .stats {
+    grid-template-columns: repeat(2, minmax(160px, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .stats {
+    grid-template-columns: 1fr;
+  }
+
+  .controls {
+    flex-direction: column;
+  }
+
+  .search,
+  .select {
+    width: 100%;
+    min-width: 0;
+  }
+}
